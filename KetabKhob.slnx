@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Common/">
+    <Project Path="Common/Common.Domain/Common.Domain.csproj" Id="d0913096-46da-468d-bf3f-c2f4783ec359" />
+  </Folder>
   <Folder Name="/Shop/">
     <Project Path="Shop/Shop.Application/Shop.Application.csproj" />
     <Project Path="Shop/Shop.Domain/Shop.Domain.csproj" />
