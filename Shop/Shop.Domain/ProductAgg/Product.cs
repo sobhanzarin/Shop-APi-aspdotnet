@@ -131,7 +131,11 @@ namespace Shop.Domain.ProductAgg
                 if (domainService.SlugIsExist(slug))
                     throw new SlugDuplicateException();
         }
-
+        /// <summary>
+        /// متد ساخت slug
+        /// </summary>
+        /// <returns></returns>
+        /// <exception cref="InvalidDomainDataException"></exception>
         private string GenerateSlugFromTitle()
         {
             if (string.IsNullOrWhiteSpace(Title))
