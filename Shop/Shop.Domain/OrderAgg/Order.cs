@@ -1,4 +1,5 @@
-﻿using Shop.Domain.OrderAgg.Enums;
+﻿using Common.Domain;
+using Shop.Domain.OrderAgg.Enums;
 using Shop.Domain.OrderAgg.ValueObjects;
 using System;
 using System.Collections.Generic;
@@ -6,7 +7,7 @@ using System.Text;
 
 namespace Shop.Domain.OrderAgg
 {
-    public class Order
+    public class Order : AggregateRoot
     {
         private Order()
         { }
